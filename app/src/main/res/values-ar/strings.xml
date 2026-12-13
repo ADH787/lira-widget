@@ -91,6 +91,7 @@
     <string name="theme_transparent">شفافة</string>
     <string name="theme_transparent_hint">السمة الشفافة تتيح رؤية خلفية الشاشة.</string>
     <string name="resize_hint">يمكنك تغيير حجم الودجة على الشاشة الرئيسية لإظهار تفاصيل أكثر أو أقل.</string>
+    <string name="disclaimer_short">إخلاء مسؤولية: هذه ليست نصيحة مالية. قد تتأخر الأسعار أو تكون غير دقيقة. استخدم التطبيق على مسؤوليتك. المطوّر غير مسؤول عن أي خسائر مالية أو أضرار أخرى يسببها التطبيق أو بياناته.</string>
     <string name="label_accent">اللون</string>
     <string name="accent_green">لافندر</string>
     <string name="accent_gold">ذهبي</string>

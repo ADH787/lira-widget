@@ -8,6 +8,13 @@
 > review it before relying on it. See [AI_DISCLOSURE.md](AI_DISCLOSURE.md).
 > This project is not affiliated with or endorsed by SP-Today.
 
+> [!WARNING]
+> **Not financial advice. Use at your own risk.** Exchange rates can be delayed,
+> incomplete, or incorrect. To the maximum extent permitted by law, the developer
+> is not responsible for any financial losses or other damages caused by using the
+> app, relying on its data, or relying on third-party services. Read the full
+> [disclaimer](DISCLAIMER.md) before use.
+
 A widget-only Android app for the USD ⇄ Syrian lira rate, powered by
 [sp-today.com](https://sp-today.com). There is intentionally no home-screen
 launcher activity; the app lives in the launcher's widget picker and its

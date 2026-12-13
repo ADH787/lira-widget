@@ -26,6 +26,11 @@ test it before using it for anything important.
   environment or their local `local.properties`.
 - Product names and trademarks belong to their respective owners.
 
+## Disclaimer
+
+The app and data are provided without warranty and are not financial advice.
+See [DISCLAIMER.md](DISCLAIMER.md) for the full limitation of liability.
+
 ## License
 
 No separate open-source license is granted by this repository. The code and

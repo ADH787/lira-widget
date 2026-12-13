@@ -91,6 +91,7 @@
     <string name="theme_transparent">Transparent</string>
     <string name="theme_transparent_hint">Transparent lets the wallpaper show through.</string>
     <string name="resize_hint">Resize the widget on your home screen to show more or less detail.</string>
+    <string name="disclaimer_short">Disclaimer: Not financial advice. Rates may be delayed or inaccurate. Use this app at your own risk. The developer is not responsible for any financial losses or other damages caused by the app or its data.</string>
     <string name="label_accent">Accent</string>
     <string name="accent_green">Lavender</string>
     <string name="accent_gold">Gold</string>
