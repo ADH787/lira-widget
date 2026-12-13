@@ -92,8 +92,15 @@ wrapper (already included).
 The release build is signed with the local debug keystore so it can be
 sideloaded. Replace the signing config before publishing to a store.
 
-The app binary is intentionally not committed to this repository because the
-SP-Today API key is compiled into it. Build your own APK with your own key.
+## Download
+
+The signed APK is attached to the [latest release](https://github.com/ADH787/lira-widget/releases/latest).
+It is debug-signed and intended for sideloading.
+
+> [!WARNING]
+> The published APK contains a compiled SP-Today API key, and anyone who
+> downloads the APK can extract it. If that key is private, build the app
+> yourself with your own key instead of using the prebuilt APK.
 
 ## API
 
