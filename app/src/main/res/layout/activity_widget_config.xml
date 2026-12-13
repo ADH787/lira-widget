@@ -1,0 +1,933 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/config_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_config"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="20dp"
+        android:paddingTop="12dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="10dp">
+
+        <ImageButton
+            android:id="@+id/close_button"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/bg_icon_circle"
+            android:contentDescription="@string/config_close"
+            android:padding="10dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_close" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/config_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
+                android:includeFontPadding="false"
+                android:text="@string/config_title"
+                android:textColor="@color/config_text"
+                android:textSize="20sp" />
+
+            <TextView
+                android:id="@+id/config_subtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:fontFamily="sans-serif"
+                android:includeFontPadding="false"
+                android:text="@string/config_subtitle"
+                android:textColor="@color/config_text_muted"
+                android:textSize="12sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <ScrollView
+        android:id="@+id/config_scroll"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        android:overScrollMode="never"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="6dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="26dp">
+
+            <TextView
+                style="@style/Text.Lira.Section"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_marginBottom="9dp"
+                android:text="@string/preview" />
+
+            <FrameLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_preview_backdrop"
+                android:elevation="5dp"
+                android:padding="9dp">
+
+                <LinearLayout
+                    android:id="@+id/preview_surface"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_widget_dark"
+                    android:orientation="vertical"
+                    android:paddingStart="17dp"
+                    android:paddingTop="14dp"
+                    android:paddingEnd="15dp"
+                    android:paddingBottom="12dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/preview_pair"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="sans-serif-medium"
+                            android:includeFontPadding="false"
+                            android:letterSpacing="0.06"
+                            android:text="@string/widget_pair"
+                            android:textColor="@color/widget_dark_secondary"
+                            android:textSize="11sp" />
+
+                        <TextView
+                            android:id="@+id/preview_dot"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="7dp"
+                            android:fontFamily="sans-serif"
+                            android:includeFontPadding="false"
+                            android:text="●"
+                            android:textColor="#D0BCFF"
+                            android:textSize="10sp" />
+
+                        <TextView
+                            android:id="@+id/preview_live"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="4dp"
+                            android:fontFamily="sans-serif-medium"
+                            android:includeFontPadding="false"
+                            android:letterSpacing="0.06"
+                            android:text="@string/widget_live"
+                            android:textColor="#D0BCFF"
+                            android:textSize="10sp" />
+
+                        <Space
+                            android:layout_width="0dp"
+                            android:layout_height="1dp"
+                            android:layout_weight="1" />
+
+                        <TextView
+                            android:id="@+id/preview_city"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="sans-serif"
+                            android:includeFontPadding="false"
+                            android:text="@string/city_general"
+                            android:textColor="@color/widget_dark_secondary"
+                            android:textSize="10sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/preview_badge"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:background="@drawable/bg_selected_lavender"
+                            android:fontFamily="sans-serif-medium"
+                            android:includeFontPadding="false"
+                            android:letterSpacing="0.05"
+                            android:paddingStart="10dp"
+                            android:paddingTop="4dp"
+                            android:paddingEnd="10dp"
+                            android:paddingBottom="4dp"
+                            android:text="@string/rate_sell_upper"
+                            android:textColor="@color/on_selected"
+                            android:textSize="10sp" />
+
+                        <TextView
+                            android:id="@+id/preview_base"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp"
+                            android:fontFamily="sans-serif"
+                            android:includeFontPadding="false"
+                            android:text="@string/one_usd"
+                            android:textColor="@color/widget_dark_secondary"
+                            android:textSize="10sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="bottom"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/preview_value"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="sans-serif-medium"
+                            android:fontFeatureSettings="tnum"
+                            android:includeFontPadding="false"
+                            android:maxLines="1"
+                            android:text="156.25"
+                            android:textColor="@color/widget_dark_primary"
+                            android:textSize="34sp" />
+
+                        <TextView
+                            android:id="@+id/preview_unit"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="6dp"
+                            android:layout_marginBottom="4dp"
+                            android:fontFamily="sans-serif"
+                            android:includeFontPadding="false"
+                            android:text="@string/preview_syp_suffix"
+                            android:textColor="@color/widget_dark_secondary"
+                            android:textSize="11sp" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/preview_change_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="1dp"
+                        android:fontFamily="sans-serif-medium"
+                        android:fontFeatureSettings="tnum"
+                        android:includeFontPadding="false"
+                        android:text="@string/preview_change_today"
+                        android:textColor="@color/positive"
+                        android:textSize="11sp" />
+
+                    <TextView
+                        android:id="@+id/preview_reverse"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:fontFamily="sans-serif"
+                        android:fontFeatureSettings="tnum"
+                        android:includeFontPadding="false"
+                        android:maxLines="1"
+                        android:text="@string/preview_reverse"
+                        android:textColor="@color/widget_dark_secondary"
+                        android:textSize="10sp"
+                        android:visibility="gone" />
+
+                    <LinearLayout
+                        android:id="@+id/preview_quotes_row"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:baselineAligned="false"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:id="@+id/preview_buy_card"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_surface_dark"
+                            android:gravity="center_vertical"
+                            android:minHeight="36dp"
+                            android:orientation="horizontal"
+                            android:paddingStart="11dp"
+                            android:paddingTop="7dp"
+                            android:paddingEnd="11dp"
+                            android:paddingBottom="7dp">
+
+                            <TextView
+                                android:id="@+id/preview_buy_label"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:fontFamily="sans-serif-medium"
+                                android:includeFontPadding="false"
+                                android:letterSpacing="0.06"
+                                android:text="@string/rate_buy_upper"
+                                android:textColor="@color/widget_dark_secondary"
+                                android:textSize="10sp" />
+
+                            <TextView
+                                android:id="@+id/preview_buy_value"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="sans-serif-medium"
+                                android:fontFeatureSettings="tnum"
+                                android:includeFontPadding="false"
+                                android:text="155.75"
+                                android:textColor="@color/widget_dark_primary"
+                                android:textSize="13sp" />
+                        </LinearLayout>
+
+                        <Space
+                            android:layout_width="8dp"
+                            android:layout_height="1dp" />
+
+                        <LinearLayout
+                            android:id="@+id/preview_sell_card"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_selected_lavender"
+                            android:gravity="center_vertical"
+                            android:minHeight="36dp"
+                            android:orientation="horizontal"
+                            android:paddingStart="11dp"
+                            android:paddingTop="7dp"
+                            android:paddingEnd="11dp"
+                            android:paddingBottom="7dp">
+
+                            <TextView
+                                android:id="@+id/preview_sell_label"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:fontFamily="sans-serif-medium"
+                                android:includeFontPadding="false"
+                                android:letterSpacing="0.06"
+                                android:text="@string/rate_sell_upper"
+                                android:textColor="@color/on_selected"
+                                android:textSize="10sp" />
+
+                            <TextView
+                                android:id="@+id/preview_sell_value"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="sans-serif-medium"
+                                android:fontFeatureSettings="tnum"
+                                android:includeFontPadding="false"
+                                android:text="156.25"
+                                android:textColor="@color/on_selected"
+                                android:textSize="13sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="9dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/preview_updated"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="sans-serif"
+                            android:fontFeatureSettings="tnum"
+                            android:includeFontPadding="false"
+                            android:text="@string/preview_updated"
+                            android:textColor="@color/widget_dark_secondary"
+                            android:textSize="10sp" />
+
+                        <Space
+                            android:layout_width="0dp"
+                            android:layout_height="1dp"
+                            android:layout_weight="1" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="sans-serif"
+                            android:includeFontPadding="false"
+                            android:text="@string/brand"
+                            android:textColor="@color/widget_dark_secondary"
+                            android:textSize="10sp" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/preview_minimal_surface"
+                    android:layout_width="match_parent"
+                    android:layout_height="138dp"
+                    android:layoutDirection="locale"
+                    android:background="@drawable/bg_widget_dark"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:paddingStart="18dp"
+                    android:paddingTop="13dp"
+                    android:paddingEnd="18dp"
+                    android:paddingBottom="12dp"
+                    android:visibility="gone">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/preview_minimal_pair"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="sans-serif-medium"
+                            android:includeFontPadding="false"
+                            android:letterSpacing="0.06"
+                            android:text="@string/widget_pair_compact"
+                            android:textColor="@color/widget_dark_secondary"
+                            android:textSize="11sp" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="3dp"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:id="@+id/preview_minimal_value"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="sans-serif-medium"
+                                android:fontFeatureSettings="tnum"
+                                android:includeFontPadding="false"
+                                android:maxLines="1"
+                                android:text="156.25"
+                                android:textColor="@color/widget_dark_primary"
+                                android:textSize="54sp" />
+
+                            <TextView
+                                android:id="@+id/preview_minimal_unit"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="7dp"
+                                android:layout_marginBottom="5dp"
+                                android:fontFamily="sans-serif"
+                                android:includeFontPadding="false"
+                                android:text="@string/preview_syp_suffix"
+                                android:textColor="@color/widget_dark_secondary"
+                                android:textSize="12sp" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/preview_retry_button"
+                android:layout_width="wrap_content"
+                android:layout_height="36dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_retry_button"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="center"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:text="@string/preview_retry"
+                android:textColor="@color/config_text"
+                android:textSize="12sp"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/source_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="9dp"
+                android:fontFamily="sans-serif"
+                android:includeFontPadding="false"
+                android:text="@string/source"
+                android:textColor="@color/config_text_faint"
+                android:textSize="10sp" />
+
+            <TextView
+                android:id="@+id/resize_hint"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="4dp"
+                android:fontFamily="sans-serif"
+                android:includeFontPadding="false"
+                android:lineSpacingExtra="2dp"
+                android:text="@string/resize_hint"
+                android:textColor="@color/config_text_faint"
+                android:textSize="11sp" />
+
+            <TextView
+                style="@style/Text.Lira.Section"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="23dp"
+                android:layout_marginBottom="9dp"
+                android:text="@string/section_quote" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_config_card"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    style="@style/Text.Lira.RowLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_rate_type" />
+
+                <TextView
+                    style="@style/Text.Lira.Helper"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:text="@string/label_rate_type_hint" />
+
+                <RadioGroup
+                    android:id="@+id/rate_type_group"
+                    style="@style/Widget.Lira.SegmentGroup"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:checkedButton="@id/rate_sell">
+
+                    <RadioButton
+                        android:id="@+id/rate_buy"
+                        style="@style/Widget.Lira.Segment"
+                        android:text="@string/rate_buy" />
+
+                    <RadioButton
+                        android:id="@+id/rate_sell"
+                        style="@style/Widget.Lira.Segment"
+                        android:text="@string/rate_sell" />
+
+                    <RadioButton
+                        android:id="@+id/rate_mid"
+                        style="@style/Widget.Lira.Segment"
+                        android:text="@string/rate_mid" />
+                </RadioGroup>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="18dp"
+                    android:layout_marginBottom="17dp"
+                    android:background="@color/config_stroke" />
+
+                <TextView
+                    style="@style/Text.Lira.RowLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_direction" />
+
+                <TextView
+                    style="@style/Text.Lira.Helper"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="3dp"
+                    android:text="@string/label_direction_hint" />
+
+                <RadioGroup
+                    android:id="@+id/direction_group"
+                    style="@style/Widget.Lira.SegmentGroup"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:checkedButton="@id/direction_usd_syp">
+
+                    <RadioButton
+                        android:id="@+id/direction_usd_syp"
+                        style="@style/Widget.Lira.Segment"
+                        android:text="@string/direction_usd_syp" />
+
+                    <RadioButton
+                        android:id="@+id/direction_syp_usd"
+                        style="@style/Widget.Lira.Segment"
+                        android:text="@string/direction_syp_usd" />
+                </RadioGroup>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="18dp"
+                    android:layout_marginBottom="17dp"
+                    android:background="@color/config_stroke" />
+
+                <TextView
+                    style="@style/Text.Lira.RowLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_unit" />
+
+                <RadioGroup
+                    android:id="@+id/unit_group"
+                    style="@style/Widget.Lira.SegmentGroup"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:checkedButton="@id/unit_new">
+
+                    <RadioButton
+                        android:id="@+id/unit_new"
+                        style="@style/Widget.Lira.Segment"
+                        android:text="@string/unit_new" />
+
+                    <RadioButton
+                        android:id="@+id/unit_old"
+                        style="@style/Widget.Lira.Segment"
+                        android:text="@string/unit_old" />
+                </RadioGroup>
+
+                <TextView
+                    style="@style/Text.Lira.Helper"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/unit_hint" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="18dp"
+                    android:layout_marginBottom="17dp"
+                    android:background="@color/config_stroke" />
+
+                <TextView
+                    style="@style/Text.Lira.RowLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_city" />
+
+                <Spinner
+                    android:id="@+id/city_spinner"
+                    style="@style/Widget.Lira.Spinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="10dp" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/Text.Lira.Section"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="23dp"
+                android:layout_marginBottom="9dp"
+                android:text="@string/section_updates" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_config_card"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    style="@style/Text.Lira.RowLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_interval" />
+
+                <Spinner
+                    android:id="@+id/interval_spinner"
+                    style="@style/Widget.Lira.Spinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="10dp" />
+
+                <TextView
+                    style="@style/Text.Lira.Helper"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/label_interval_hint" />
+            </LinearLayout>
+
+            <TextView
+                style="@style/Text.Lira.Section"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_marginTop="23dp"
+                android:layout_marginBottom="9dp"
+                android:text="@string/section_appearance" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_config_card"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:id="@+id/layout_label"
+                    style="@style/Text.Lira.RowLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_layout" />
+
+                <RadioGroup
+                    android:id="@+id/layout_group"
+                    style="@style/Widget.Lira.SegmentGroup"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:checkedButton="@id/layout_detailed">
+
+                    <RadioButton
+                        android:id="@+id/layout_detailed"
+                        style="@style/Widget.Lira.Segment"
+                        android:text="@string/layout_detailed" />
+
+                    <RadioButton
+                        android:id="@+id/layout_minimal"
+                        style="@style/Widget.Lira.Segment"
+                        android:text="@string/layout_minimal" />
+                </RadioGroup>
+
+                <TextView
+                    android:id="@+id/layout_hint"
+                    style="@style/Text.Lira.Helper"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/layout_hint" />
+
+                <View
+                    android:id="@+id/layout_divider"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="18dp"
+                    android:layout_marginBottom="17dp"
+                    android:background="@color/config_stroke" />
+
+                <TextView
+                    style="@style/Text.Lira.RowLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_theme" />
+
+                <RadioGroup
+                    android:id="@+id/theme_group"
+                    style="@style/Widget.Lira.SegmentGroup"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:checkedButton="@id/theme_system">
+
+                    <RadioButton
+                        android:id="@+id/theme_system"
+                        style="@style/Widget.Lira.Segment"
+                        android:text="@string/theme_system" />
+
+                    <RadioButton
+                        android:id="@+id/theme_dark"
+                        style="@style/Widget.Lira.Segment"
+                        android:text="@string/theme_dark" />
+
+                    <RadioButton
+                        android:id="@+id/theme_light"
+                        style="@style/Widget.Lira.Segment"
+                        android:text="@string/theme_light" />
+
+                    <RadioButton
+                        android:id="@+id/theme_transparent"
+                        style="@style/Widget.Lira.Segment"
+                        android:text="@string/theme_transparent" />
+                </RadioGroup>
+
+                <TextView
+                    style="@style/Text.Lira.Helper"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/theme_transparent_hint" />
+
+                <TextView
+                    style="@style/Text.Lira.RowLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:text="@string/label_accent" />
+
+                <RadioGroup
+                    android:id="@+id/accent_group"
+                    style="@style/Widget.Lira.SegmentGroup"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:checkedButton="@id/accent_lavender">
+
+                    <RadioButton
+                        android:id="@+id/accent_lavender"
+                        style="@style/Widget.Lira.Segment"
+                        android:drawableStart="@drawable/dot_option_lavender"
+                        android:drawablePadding="6dp"
+                        android:text="@string/accent_green" />
+
+                    <RadioButton
+                        android:id="@+id/accent_gold"
+                        style="@style/Widget.Lira.Segment"
+                        android:drawableStart="@drawable/dot_option_gold"
+                        android:drawablePadding="6dp"
+                        android:text="@string/accent_gold" />
+
+                    <RadioButton
+                        android:id="@+id/accent_sky"
+                        style="@style/Widget.Lira.Segment"
+                        android:drawableStart="@drawable/dot_option_sky"
+                        android:drawablePadding="6dp"
+                        android:text="@string/accent_blue" />
+                </RadioGroup>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="19dp"
+                    android:layout_marginBottom="14dp"
+                    android:background="@color/config_stroke" />
+
+                <TextView
+                    style="@style/Text.Lira.RowLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/label_options" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:gravity="center_vertical"
+                    android:minHeight="50dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:fontFamily="sans-serif"
+                        android:text="@string/option_change"
+                        android:textColor="@color/config_text"
+                        android:textSize="14sp" />
+
+                    <Switch
+                        android:id="@+id/show_change_switch"
+                        style="@style/Widget.Lira.Switch"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:checked="true" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:minHeight="50dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:fontFamily="sans-serif"
+                        android:text="@string/option_reverse"
+                        android:textColor="@color/config_text"
+                        android:textSize="14sp" />
+
+                    <Switch
+                        android:id="@+id/show_reverse_switch"
+                        style="@style/Widget.Lira.Switch"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:checked="true" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:minHeight="50dp"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:paddingTop="6dp"
+                        android:paddingEnd="10dp"
+                        android:paddingBottom="6dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="sans-serif"
+                            android:text="@string/option_range"
+                            android:textColor="@color/config_text"
+                            android:textSize="14sp" />
+
+                        <TextView
+                            style="@style/Text.Lira.Helper"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:text="@string/option_range_hint" />
+                    </LinearLayout>
+
+                    <Switch
+                        android:id="@+id/show_buy_sell_switch"
+                        style="@style/Widget.Lira.Switch"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:checked="true" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/config_bg"
+        android:orientation="vertical">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@color/config_stroke" />
+
+        <Button
+            android:id="@+id/save_button"
+            style="@style/Widget.Lira.SaveButton"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginBottom="12dp"
+            android:text="@string/save_widget" />
+    </LinearLayout>
+</LinearLayout>

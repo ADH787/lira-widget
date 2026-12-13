@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lira Widget</string>
+    <string name="widget_label">Lira exchange</string>
+    <string name="widget_description">USD and Syrian lira exchange rates at a glance.</string>
+    <string name="widget_compact_label">Lira rate strip</string>
+    <string name="widget_compact_description">A wide, short USD to Syrian lira rate strip.</string>
+    <string name="config_new_compact">Add Lira strip</string>
+    <string name="widget_pair">USD / SYP</string>
+    <string name="widget_pair_reverse">SYP / USD</string>
+    <string name="widget_pair_compact">USD/SYP</string>
+    <string name="widget_pair_reverse_compact">SYP/USD</string>
+    <string name="widget_live">LIVE</string>
+    <string name="widget_cached">CACHED</string>
+    <string name="widget_loading">SYNCING</string>
+
+    <string name="rate_buy">Buy</string>
+    <string name="rate_sell">Sell</string>
+    <string name="rate_mid">Mid</string>
+    <string name="rate_buy_upper">BUY</string>
+    <string name="rate_sell_upper">SELL</string>
+    <string name="rate_mid_upper">MID</string>
+    <string name="rate_type_line">%1$s · %2$s</string>
+    <string name="one_usd">1 US Dollar</string>
+    <string name="one_new_syp">1 new Syrian lira</string>
+    <string name="one_old_syp">1 old Syrian lira</string>
+    <string name="syp_new_suffix">New SYP</string>
+    <string name="syp_old_suffix">Old SYP</string>
+    <string name="day_range">DAY RANGE</string>
+    <string name="period_today">24H</string>
+    <string name="change_today">%1$s today</string>
+    <string name="rev_usd_to_syp">1 USD = %1$s SYP</string>
+    <string name="rev_syp_to_usd">1,000 SYP ≈ %1$s</string>
+    <string name="rev_usd_to_syp_new">1 USD = %1$s new SYP</string>
+    <string name="rev_usd_to_syp_old">1 USD = %1$s old SYP</string>
+    <string name="rev_syp_to_usd_new">1,000 new SYP ≈ %1$s</string>
+    <string name="rev_syp_to_usd_old">1,000 old SYP ≈ %1$s</string>
+
+    <string name="updated">Updated %1$s</string>
+    <string name="updated_today">Updated today, %1$s</string>
+    <string name="updating">Updating…</string>
+    <string name="updating_rates">Updating rates…</string>
+    <string name="offline">Offline · %1$s</string>
+    <string name="rates_unavailable">Rates unavailable</string>
+    <string name="tap_to_refresh">Tap to retry</string>
+    <string name="no_api_key">API key missing</string>
+    <string name="network_error">Couldn\'t update</string>
+    <string name="brand">sp-today.com</string>
+    <string name="range_separator">%1$s – %2$s</string>
+
+    <string name="cd_refresh">Refresh rates</string>
+    <string name="cd_settings">Widget settings</string>
+    <string name="cd_widget">USD to Syrian lira exchange rate</string>
+
+    <string name="config_title">Lira widget</string>
+    <string name="config_subtitle">USD ⇄ Syrian lira</string>
+    <string name="config_new">Add Lira widget</string>
+    <string name="config_existing">Widget settings</string>
+    <string name="config_close">Close</string>
+    <string name="preview">PREVIEW</string>
+    <string name="section_quote">QUOTE</string>
+    <string name="section_updates">UPDATES</string>
+    <string name="section_appearance">APPEARANCE</string>
+    <string name="label_rate_type">Rate</string>
+    <string name="label_rate_type_hint">Choose buy, sell, or mid-market.</string>
+    <string name="label_direction">Direction</string>
+    <string name="label_direction_hint">Mirror the widget to show lira in dollars.</string>
+    <string name="direction_usd_syp">USD → SYP</string>
+    <string name="direction_syp_usd">SYP → USD</string>
+    <string name="label_unit">Lira unit</string>
+    <string name="unit_new">New lira</string>
+    <string name="unit_old">Old lira</string>
+    <string name="unit_hint">1 new lira = 100 old lira.</string>
+    <string name="label_city">City</string>
+    <string name="label_interval">Refresh</string>
+    <string name="label_interval_hint">Android may delay background updates to save battery.</string>
+    <string name="interval_15">Every 15 minutes</string>
+    <string name="interval_30">Every 30 minutes</string>
+    <string name="interval_60">Every hour</string>
+    <string name="interval_180">Every 3 hours</string>
+    <string name="interval_360">Every 6 hours</string>
+    <string name="interval_manual">Manual only</string>
+    <string name="label_layout">Layout</string>
+    <string name="layout_detailed">Detailed</string>
+    <string name="layout_minimal">Minimal</string>
+    <string name="layout_hint">Minimal shows only the rate and unit.</string>
+    <string name="label_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_transparent">Transparent</string>
+    <string name="theme_transparent_hint">Transparent lets the wallpaper show through.</string>
+    <string name="resize_hint">Resize the widget on your home screen to show more or less detail.</string>
+    <string name="label_accent">Accent</string>
+    <string name="accent_green">Lavender</string>
+    <string name="accent_gold">Gold</string>
+    <string name="accent_blue">Sky</string>
+    <string name="label_options">Details</string>
+    <string name="option_change">Show 24-hour change</string>
+    <string name="option_reverse">Show reverse conversion</string>
+    <string name="option_range">Show buy &amp; sell rates</string>
+    <string name="option_range_hint">Shown when the widget is tall enough.</string>
+    <string name="save_widget">Save widget</string>
+    <string name="saving">Saving…</string>
+    <string name="source">Rates by sp-today.com</string>
+    <string name="preview_offline">Saved rate</string>
+    <string name="preview_loading">Updating rates…</string>
+    <string name="preview_error">Rates unavailable — check your connection.</string>
+    <string name="preview_error_retry">Rates unavailable — tap to retry.</string>
+    <string name="preview_retry">Retry</string>
+    <string name="city_general">General</string>
+    <string name="city_hasakah">Al-Hasakah</string>
+
+    <string name="preview_rate_label">SELL · 1 US Dollar</string>
+    <string name="preview_syp_suffix">New SYP</string>
+    <string name="preview_reverse">1 USD = 156.25 SYP</string>
+    <string name="preview_updated">Updated 3:08 PM</string>
+    <string name="preview_change_today">▲ 0.65% today</string>
+</resources>

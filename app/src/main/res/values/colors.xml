@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="config_bg">#120F15</color>
+    <color name="config_surface">#1D1922</color>
+    <color name="config_surface_raised">#26212D</color>
+    <color name="config_stroke">#3A3342</color>
+    <color name="config_text">#F6EFF8</color>
+    <color name="config_text_muted">#C5B9CC</color>
+    <color name="config_text_faint">#8C8194</color>
+    <color name="emerald">#D6C4FF</color>
+    <color name="emerald_deep">#6750A4</color>
+    <color name="emerald_dim">#332A45</color>
+    <color name="gold">#F2C96D</color>
+    <color name="sky">#A8D5FF</color>
+    <color name="positive">#8FE3A6</color>
+    <color name="negative">#FFB4AB</color>
+    <color name="selected_lavender">#E5D5FF</color>
+    <color name="selected_gold">#F6D488</color>
+    <color name="selected_sky">#C6E5FF</color>
+    <color name="on_selected">#201A29</color>
+
+    <color name="widget_dark_bg_start">#E61C1820</color>
+    <color name="widget_dark_bg_end">#E60D0B10</color>
+    <color name="widget_dark_primary">#F6EFF8</color>
+    <color name="widget_dark_secondary">#C5B9CC</color>
+    <color name="widget_dark_divider">#33FFFFFF</color>
+    <color name="widget_light_bg_start">#F5FCF8FC</color>
+    <color name="widget_light_bg_end">#EBF0E9F0</color>
+    <color name="widget_light_primary">#201A23</color>
+    <color name="widget_light_secondary">#6D6572</color>
+    <color name="widget_light_divider">#33000000</color>
+
+    <color name="switch_thumb_on">#D6C4FF</color>
+    <color name="switch_thumb_off">#7A7180</color>
+    <color name="switch_track_on">#5A4A80</color>
+    <color name="switch_track_off">#2A2431</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

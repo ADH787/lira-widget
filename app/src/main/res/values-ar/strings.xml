@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ليرة</string>
+    <string name="widget_label">سعر الليرة</string>
+    <string name="widget_description">سعر صرف الدولار والليرة السورية بنظرة واحدة.</string>
+    <string name="widget_compact_label">شريط سعر الليرة</string>
+    <string name="widget_compact_description">شريط عريض وقصير لسعر الدولار بالليرة السورية.</string>
+    <string name="config_new_compact">إضافة شريط ليرة</string>
+    <string name="widget_pair">USD / ل.س</string>
+    <string name="widget_pair_reverse">ل.س / USD</string>
+    <string name="widget_pair_compact">USD/ل.س</string>
+    <string name="widget_pair_reverse_compact">ل.س/USD</string>
+    <string name="widget_live">مباشر</string>
+    <string name="widget_cached">محفوظ</string>
+    <string name="widget_loading">تحديث</string>
+
+    <string name="rate_buy">شراء</string>
+    <string name="rate_sell">مبيع</string>
+    <string name="rate_mid">وسطي</string>
+    <string name="rate_buy_upper">شراء</string>
+    <string name="rate_sell_upper">مبيع</string>
+    <string name="rate_mid_upper">وسطي</string>
+    <string name="rate_type_line">%1$s · %2$s</string>
+    <string name="one_usd">1 دولار أمريكي</string>
+    <string name="one_new_syp">1 ليرة سورية جديدة</string>
+    <string name="one_old_syp">1 ليرة سورية قديمة</string>
+    <string name="syp_new_suffix">ل.س جديدة</string>
+    <string name="syp_old_suffix">ل.س قديمة</string>
+    <string name="day_range">نطاق اليوم</string>
+    <string name="period_today">24 س</string>
+    <string name="change_today">%1$s اليوم</string>
+    <string name="rev_usd_to_syp">1 USD = %1$s ل.س</string>
+    <string name="rev_syp_to_usd">1,000 ل.س ≈ %1$s</string>
+    <string name="rev_usd_to_syp_new">1 USD = %1$s ل.س جديدة</string>
+    <string name="rev_usd_to_syp_old">1 USD = %1$s ل.س قديمة</string>
+    <string name="rev_syp_to_usd_new">1,000 ل.س جديدة ≈ %1$s</string>
+    <string name="rev_syp_to_usd_old">1,000 ل.س قديمة ≈ %1$s</string>
+
+    <string name="updated">آخر تحديث %1$s</string>
+    <string name="updated_today">آخر تحديث اليوم، %1$s</string>
+    <string name="updating">جارٍ التحديث…</string>
+    <string name="updating_rates">جارٍ تحديث الأسعار…</string>
+    <string name="offline">دون اتصال · %1$s</string>
+    <string name="rates_unavailable">الأسعار غير متوفرة</string>
+    <string name="tap_to_refresh">اضغط لإعادة المحاولة</string>
+    <string name="no_api_key">مفتاح API مفقود</string>
+    <string name="network_error">تعذّر التحديث</string>
+    <string name="brand">sp-today.com</string>
+    <string name="range_separator">%1$s – %2$s</string>
+
+    <string name="cd_refresh">تحديث الأسعار</string>
+    <string name="cd_settings">إعدادات الودجة</string>
+    <string name="cd_widget">سعر صرف الدولار إلى الليرة السورية</string>
+
+    <string name="config_title">ليرة</string>
+    <string name="config_subtitle">USD ⇄ الليرة السورية</string>
+    <string name="config_new">إضافة ودجة ليرة</string>
+    <string name="config_existing">إعدادات الودجة</string>
+    <string name="config_close">إغلاق</string>
+    <string name="preview">معاينة</string>
+    <string name="section_quote">السعر</string>
+    <string name="section_updates">التحديث</string>
+    <string name="section_appearance">المظهر</string>
+    <string name="label_rate_type">السعر</string>
+    <string name="label_rate_type_hint">اختر سعر الشراء أو المبيع أو الوسطي.</string>
+    <string name="label_direction">الاتجاه</string>
+    <string name="label_direction_hint">اعرض الليرة مقابل الدولار بدلاً من العكس.</string>
+    <string name="direction_usd_syp">USD → ل.س</string>
+    <string name="direction_syp_usd">ل.س → USD</string>
+    <string name="label_unit">وحدة الليرة</string>
+    <string name="unit_new">ليرة جديدة</string>
+    <string name="unit_old">ليرة قديمة</string>
+    <string name="unit_hint">1 ليرة جديدة = 100 ليرة قديمة.</string>
+    <string name="label_city">المدينة</string>
+    <string name="label_interval">التحديث</string>
+    <string name="label_interval_hint">قد يؤجّل أندرويد التحديث في الخلفية لتوفير البطارية.</string>
+    <string name="interval_15">كل 15 دقيقة</string>
+    <string name="interval_30">كل 30 دقيقة</string>
+    <string name="interval_60">كل ساعة</string>
+    <string name="interval_180">كل 3 ساعات</string>
+    <string name="interval_360">كل 6 ساعات</string>
+    <string name="interval_manual">يدوي فقط</string>
+    <string name="label_layout">التنسيق</string>
+    <string name="layout_detailed">تفصيلي</string>
+    <string name="layout_minimal">مبسّط</string>
+    <string name="layout_hint">المبسّط يعرض السعر والوحدة فقط.</string>
+    <string name="label_theme">السمة</string>
+    <string name="theme_system">النظام</string>
+    <string name="theme_dark">داكنة</string>
+    <string name="theme_light">فاتحة</string>
+    <string name="theme_transparent">شفافة</string>
+    <string name="theme_transparent_hint">السمة الشفافة تتيح رؤية خلفية الشاشة.</string>
+    <string name="resize_hint">يمكنك تغيير حجم الودجة على الشاشة الرئيسية لإظهار تفاصيل أكثر أو أقل.</string>
+    <string name="label_accent">اللون</string>
+    <string name="accent_green">لافندر</string>
+    <string name="accent_gold">ذهبي</string>
+    <string name="accent_blue">سماوي</string>
+    <string name="label_options">التفاصيل</string>
+    <string name="option_change">إظهار تغيّر 24 ساعة</string>
+    <string name="option_reverse">إظهار التحويل العكسي</string>
+    <string name="option_range">إظهار أسعار الشراء والمبيع</string>
+    <string name="option_range_hint">تظهر عندما تكون الودجة أطول.</string>
+    <string name="save_widget">حفظ الودجة</string>
+    <string name="saving">جارٍ الحفظ…</string>
+    <string name="source">الأسعار من sp-today.com</string>
+    <string name="preview_offline">سعر محفوظ</string>
+    <string name="preview_loading">جارٍ تحديث الأسعار…</string>
+    <string name="preview_error">تعذّر جلب الأسعار — تحقق من اتصالك.</string>
+    <string name="preview_error_retry">تعذّر جلب الأسعار — اضغط لإعادة المحاولة.</string>
+    <string name="preview_retry">إعادة المحاولة</string>
+    <string name="city_general">سوريا - عام</string>
+    <string name="city_hasakah">الحسكة</string>
+
+    <string name="preview_rate_label">مبيع · 1 دولار أمريكي</string>
+    <string name="preview_syp_suffix">ل.س جديدة</string>
+    <string name="preview_reverse">1 USD = 156.25 ل.س</string>
+    <string name="preview_updated">آخر تحديث 3:08 م</string>
+    <string name="preview_change_today">▲ 0.65% اليوم</string>
+</resources>
