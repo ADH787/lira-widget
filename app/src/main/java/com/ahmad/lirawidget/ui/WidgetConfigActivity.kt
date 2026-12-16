@@ -21,7 +21,6 @@ import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
 import com.ahmad.lirawidget.R
 import com.ahmad.lirawidget.data.AccentColor
-import com.ahmad.lirawidget.data.ApiClient
 import com.ahmad.lirawidget.data.City
 import com.ahmad.lirawidget.data.LiraUnit
 import com.ahmad.lirawidget.data.MarketData
@@ -309,8 +308,7 @@ open class WidgetConfigActivity : Activity() {
 
         executor.execute {
             val result = runCatching {
-                val raw = ApiClient.fetchLatest()
-                RateRepository.save(applicationContext, raw)
+                RateRepository.refresh(applicationContext)
             }
             result.exceptionOrNull()?.let {
                 RateRepository.markRefreshFailure(applicationContext)

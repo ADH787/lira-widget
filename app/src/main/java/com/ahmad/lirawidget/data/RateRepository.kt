@@ -42,6 +42,34 @@ object RateRepository {
         }
     }
 
+
+    /**
+     * Refresh from the keyed API first, then fall back to SP-Today's public
+     * live snapshot when the API is unavailable or its quota is exhausted.
+     */
+    fun refresh(context: Context): MarketData {
+        val appContext = context.applicationContext
+        var primaryFailure: Exception? = null
+
+        if (hasApiKey()) {
+            try {
+                return save(appContext, ApiClient.fetchLatest())
+            } catch (exception: Exception) {
+                primaryFailure = exception
+            }
+        }
+
+        return try {
+            val knownCities = cached(appContext)?.cities
+            save(appContext, SnapshotApi.fetchNormalized(knownCities))
+        } catch (fallbackFailure: Exception) {
+            if (primaryFailure != null) {
+                fallbackFailure.addSuppressed(primaryFailure)
+            }
+            throw fallbackFailure
+        }
+    }
+
     @Synchronized
     fun save(context: Context, raw: String): MarketData {
         val fetchedAt = System.currentTimeMillis()

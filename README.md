@@ -119,11 +119,28 @@ X-API-Key: <SPTODAY_API_KEY>
 ```
 
 The endpoint returns the new-lira feed. Old-lira values are derived from the
-new-lira values (`× 100`) to keep the widget to one request per refresh.
+new-lira values (`× 100`).
+
+### Quota fallback
+
+SP-Today's free API key plan is limited to **100 requests per month**. If the
+keyed endpoint fails, returns HTTP 429 / `QUOTA_EXCEEDED`, or its response cannot
+be parsed, the app automatically falls back to SP-Today's public live snapshot:
+
+```text
+GET https://sse.sp-today.com/snapshot
+```
+
+That snapshot is keyless and carries old-lira values, which the app normalizes
+to new lira (`÷ 100`) before caching. The widget therefore keeps syncing when
+the API quota is exhausted. If both sources fail, the widget keeps its cached
+rate and shows an offline/cached state. The snapshot is an undocumented public
+endpoint used by the SP-Today website and may change without notice.
 
 The API key is embedded in the APK by design (there is no login server). Anyone
-with the APK can extract it. Do not publish an APK built with a private key
-without replacing this with a proxy/backend or a per-user key mechanism.
+with the APK can extract it. The published release APK in this repository
+contains a compiled key; build from source with your own key for private use or
+a proxy/per-user key design for wider distribution.
 
 ## Refresh behavior
 
